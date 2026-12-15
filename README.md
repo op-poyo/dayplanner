@@ -1,4 +1,4 @@
-# DayPlanner v1.10
+# DayPlanner
 
 Personal Android planner: Google Calendar timeline with travel times, daily tasks, weekly/monthly goals, routines, and a home-screen widget. Local-first, no server. See `PLAN.md` for the design and its self-review.
 
